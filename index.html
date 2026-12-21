@@ -145,7 +145,8 @@ background:
   <div class="div rv">यांचा शुभविवाह</div>
   <div class="arch rv"><div class="ic">🪔</div>
     <div class="nm gold">चि. सौ. कां. सोनाली</div>
-    <p class="en">with</p>
+    <p>श्री. [वडिलांचे नाव] आणि सौ. [आईचे नाव] यांची सुकन्या<br>[गाव], जि. [जिल्हा]</p>
+<p class="en">Daughter of Mr. [Father's name] &amp; Mrs. [Mother's name], [Town], [District]</p>
   </div>
   <p class="en rv">Together with their families, Suraj and Sonali joyfully invite you to their wedding ceremony. We would be honoured by your presence.</p>
 </section>
@@ -154,8 +155,8 @@ background:
   <h2 class="gold rv">॥ विवाह सोहळा ॥</h2>
   <p class="en rv">Wedding Ceremony</p>
   <div class="cal rv"><div class="t">शुक्रवार<br><span class="en">Friday</span></div><div class="n gold">३०</div><div style="padding-bottom:10px">एप्रिल २०२७<br><span class="en">April 2027</span></div></div>
-  <p class="rv">या शुभदिनी विवाह करण्याचे योजिले आहे.<br>तरी आपली उपस्थिती प्रार्थनीय आहे.</p>
-  <a class="btn rv" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Suraj+%26+Sonali+Wedding&dates=20270430/20270501&location=Laxmi+Narasimha+Mangal+Karyalay,+Devrukh,+Sangameshwar,+Ratnagiri">कॅलेंडरमध्ये जोडा · Add to Calendar</a>
+  <p class="rv">या शुभदिनी दुपारी १२:३६ वाजता विवाह करण्याचे योजिले आहे.<br>तरी आपली उपस्थिती प्रार्थनीय आहे.</p>
+  <a class="btn rv" target="_blank" rel="noopener" href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Suraj+%26+Sonali+Wedding&dates=20270430T123600/20270430T143600&ctz=Asia/Kolkata&location=Laxmi+Narasimha+Mangal+Karyalay,+Devrukh,+Sangameshwar,+Ratnagiri">कॅलेंडरमध्ये जोडा · Add to Calendar</a>
   <p class="en rv" style="margin-top:14px">Or circle it on your Kalnirnay like always. That works too!</p>
 </section>
 
@@ -185,6 +186,7 @@ background:
   <p class="rv">निमंत्रक<br><span class="en">With love,</span></p>
   <p class="rv"><b>समस्त पालेकर परिवार व आप्तेष्ट</b><br><span class="en">The Palekar Family</span></p>
   <div class="rv"><span class="diya">🪔</span> <span class="diya">🪔</span> <span class="diya">🪔</span></div>
+   <p class="en rv" style="margin-top:24px;font-size:.95em;opacity:.7">Made with ♥ by Raj Jadhav (Groom’s nephew)</p>
 </section>
 
 <script>
@@ -212,7 +214,7 @@ door.addEventListener('click',openDoor);
 door.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openDoor()}});
 var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}})},{threshold:.15});
 document.querySelectorAll('.rv').forEach(function(e,i){e.style.transitionDelay=(i%4)*.08+'s';io.observe(e)});
-var target=new Date('2027-04-30T00:00:00+05:30').getTime(),nf=new Intl.NumberFormat('mr-IN-u-nu-deva');
+var target=new Date('2027-04-30T12:36:00+05:30').getTime(),nf=new Intl.NumberFormat('mr-IN-u-nu-deva');
 function tick(){var s=Math.floor(Math.max(0,target-Date.now())/1000),v={d:Math.floor(s/86400),h:Math.floor(s%86400/3600),m:Math.floor(s%3600/60),s:s%60};
   for(var k in v)document.getElementById(k).textContent=nf.format(v[k])}
 tick();setInterval(tick,1000);
